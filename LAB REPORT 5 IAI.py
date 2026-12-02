@@ -60,4 +60,5 @@ for uploaded_file in uploaded_files:
     # Step 9: bar chart
     st.subheader("Prediction Probabilities")
     st.bar_chart(df, x="Label", y="Probability")
+    
  
